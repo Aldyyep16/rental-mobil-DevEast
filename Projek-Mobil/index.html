@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rental Kendaraan DevEast</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="nav-left">
+        <img src="./img/logo-rental.png" alt="logo" class="logo" />
+      </div>
+
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Rental</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Kontak</a></li>
+        <li><a href="#">Tentang</a></li>
+      </ul>
+
+      <div class="nav-profile">
+        <div class="profile-icon">👤</div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <h1>BUTUH KENDARAAN BERKUALITAS UNTUK PERJALANAN ANDA?</h1>
+        <p>
+          Temukan Rental Kendaraan Ideal Sesuai Pilihan Hanya Di Rental
+          Kendaraan DevEast.<br />
+          Tersedia Di Kota Bandung, Jakarta, Jogja, Dan Kota Besar Lainnya.
+        </p>
+
+        <div class="search-box">
+          <select>
+            <option value="" disabled selected hidden>Kota</option>
+            <option>Bandung</option>
+          </select>
+          <select>
+            <option value="" disabled selected hidden>tipe</option>
+            <option>Mobil</option>
+            <option>Motor</option>
+          </select>
+          <select>
+            <option value="" disabled selected hidden>jenis</option>
+            <option>SUV</option>
+            <option>Hatchback</option>
+            <option>Sport</option>
+            <option>MPV</option>
+            <option>Caferacer</option>
+          </select>
+          <select>
+            <option value="" disabled selected hidden>Penumpang</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+          </select>
+
+          <button id="search-btn" type="button">Cari</button>
+        </div>
+        <div
+          id="search-results"
+          class="search-results"
+          aria-live="polite"
+        ></div>
+      </div>
+    </header>
+
+    <!-- SECTION SEWA MURAH -->
+    <section class="section">
+      <h2>Sewa Murah, Perjalanan Mudah</h2>
+
+      <p>
+        Setiap perjalanan memiliki kebutuhan transportasi yang berbeda. Rental
+        Kendaraan DevEast hadir memberikan layanan terbaik untuk memenuhi
+        mobilitas Anda. Kami menyediakan pilihan rental mobil dan rental motor
+        yang nyaman, terawat, dan siap digunakan kapan saja. Hubungi kami
+        sekarang untuk solusi transportasi yang sesuai dengan kebutuhan
+        perjalanan Anda!
+      </p>
+      <p>
+        Rental Kendaraan DevEast siap menemani setiap perjalanan Anda dengan
+        layanan lengkap, mulai dari rental mobil lepas kunci, rental mobil
+        dengan driver, hingga sewa motor harian maupun bulanan. Dengan
+        fleksibilitas waktu 24 jam, Anda dapat menyewa kendaraan kapan pun tanpa
+        batasan. Nikmati kemudahan dan kenyamanan rental kendaraan terbaik untuk
+        perjalanan bisnis, liburan, hingga keperluan pribadi. Segera hubungi
+        Rental Kendaraan DevEast dan rasakan pengalaman sewa kendaraan yang
+        praktis, fleksibel, dan terpercaya!
+      </p>
+    </section>
+
+    <!-- SECTION REKOMENDASI -->
+    <section class="section">
+      <h2>Rekomendasi Kami</h2>
+
+      <p>
+        Temukan Pilihan Mobil Dan Motor Terbaik Dari Rental Kendaraan DevEast.
+        Kami Menghadirkan Rekomendasi Kendaraan Yang Nyaman, Praktis, Dan Sesuai
+        Kebutuhan Perjalanan Anda.
+      </p>
+
+      <h3>Pilihan Mobil</h3>
+
+      <div class="card-container">
+        <div class="card">
+          <img src="./img/Hatchback_3_Daihatsu_Ayla-removebg-preview-1.png" />
+          <h4>Daihatsu AYLA</h4>
+          <p class="price">Rp 250.000 / Hari</p>
+          <span>Rating</span>
+        </div>
+
+        <div class="card">
+          <img src="mobil2.png" />
+          <h4>TOYOTA Yaris</h4>
+          <p class="price">Rp 250.000 / Hari</p>
+          <span>Rating</span>
+        </div>
+
+        <div class="card">
+          <img src="mobil3.png" />
+          <h4>Honda Brio RS</h4>
+          <p class="price">Rp 250.000 / Hari</p>
+          <span>Rating</span>
+        </div>
+      </div>
+
+      <h3>Pilihan Motor</h3>
+
+      <div class="card-container">
+        <div class="card">
+          <img src="motor1.png" />
+          <h4>Yamaha XSR 155</h4>
+          <p class="price">Rp 250.000 / Hari</p>
+          <span>Rating</span>
+        </div>
+
+        <div class="card">
+          <img src="motor2.png" />
+          <h4>Kawasaki ZX-10R</h4>
+          <p class="price">Rp 250.000 / Hari</p>
+          <span>Rating</span>
+        </div>
+
+        <div class="card">
+          <img src="motor3.png" />
+          <h4>Yamaha Aerox 155</h4>
+          <p class="price">Rp 250.000 / Hari</p>
+          <span>Rating</span>
+        </div>
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
